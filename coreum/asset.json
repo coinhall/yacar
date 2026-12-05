@@ -54,13 +54,13 @@
   },
   {
     "id": "ucore",
-    "entity": "Coreum",
-    "name": "Coreum",
-    "symbol": "COREUM",
+    "entity": "TX",
+    "name": "TX",
+    "symbol": "TX",
     "decimals": "6",
     "type": "native",
-    "icon": "https://raw.githubusercontent.com/cosmos/chain-registry/master/coreum/images/coreum.svg",
-    "coingecko": "https://www.coingecko.com/en/coins/coreum"
+    "icon": "https://raw.githubusercontent.com/cosmos/chain-registry/master/coreum/images/tx.svg",
+    "coingecko": "https://www.coingecko.com/en/coins/tx"
   },
   {
     "id": "ulone-core1zgdprlr3hz5hhke9ght8mq723a8wlnzqwd60hm",
@@ -79,6 +79,15 @@
     "type": "cw20",
     "icon": "https://raw.githubusercontent.com/cosmos/chain-registry/master/coreum/images/sara.svg",
     "coingecko": "https://www.coingecko.com/en/coins/pulsara"
+  },
+  {
+    "id": "uustx-core1rfxrg75fzuq5hgnnymjgsxj70d9w9cs8xuza7x",
+    "entity": "TX",
+    "name": "USTX",
+    "symbol": "USTX",
+    "decimals": "6",
+    "type": "cw20",
+    "icon": "https://raw.githubusercontent.com/cosmos/chain-registry/master/coreum/images/ustx.svg"
   },
   {
     "id": "xrpl11278ecf9e-core1zhs909jp9yktml6qqx9f0ptcq2xnhhj99cja03j3lfcsp2pgm86studdrz",
