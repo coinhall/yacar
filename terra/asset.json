@@ -132,6 +132,14 @@
     "icon": "https://raw.githubusercontent.com/cosmos/chain-registry/master/terra2/images/ampwhalet.svg"
   },
   {
+    "id": "factory/terra1k9j8rcyk87v5jvfla2m9wp200azegjz0eshl7n2pwv852a7ssceqsnn7pq/astro",
+    "name": "Astroport",
+    "symbol": "ASTRO",
+    "decimals": "6",
+    "type": "tokenfactory",
+    "total_supply_api": "https://terra-lcd.publicnode.com/cosmos/bank/v1beta1/supply?pagination.key=ZmFjdG9yeS90ZXJyYTFrOWo4cmN5azg3djVqdmZsYTJtOXdwMjAwYXplZ2p6MGVzaGw3bjJwd3Y4NTJhN3NzY2Vxc25uN3BxL2FzdHJv&pagination.limit=1"
+  },
+  {
     "id": "factory/terra1kkv72sv5zfx539garpych7x5xuq9m9d2a9dnvt863gk3n3g02husc2vxeu/URA",
     "entity": "Ura",
     "name": "Ura",
